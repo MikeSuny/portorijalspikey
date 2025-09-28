@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Joki THE SPIKE - Volleyball Game</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                        <span class="text-2xl">🏐</span>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold">Open Joki THE SPIKE</h1>
+                        <p class="text-sm opacity-90">Status: Always Open</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-4">
+                    <span class="bg-green-500 text-white px-3 py-1 rounded-full text-sm pulse-animation">🟢 Online</span>
+                    <span class="text-sm">Fast Response Guaranteed</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <div class="floating">
+                <h2 class="text-5xl font-bold mb-4">Gaming Services</h2>
+                <p class="text-xl mb-8 opacity-90">Joki Services untuk The Spike Volleyball Game</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full">⚡ Fast Response</span>
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full">🏆 Professional</span>
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full">💯 Trusted</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-800">Layanan Joki Kami</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="servicesGrid">
+                <!-- Services will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-800">Hubungi Admin</h3>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Admin Contact -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl text-white">👨‍💼</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">Admin Utama</h4>
+                        <p class="text-gray-600">Fast Response - Always Available</p>
+                    </div>
+                    <button onclick="openWhatsApp('62882006505675')" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300 flex items-center justify-center space-x-2">
+                        <span>📱</span>
+                        <span>Chat Admin</span>
+                    </button>
+                </div>
+
+                <!-- Backup Contact -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl text-white">👨‍💻</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-800">Admin Cadangan</h4>
+                        <p class="text-gray-600">Backup Support</p>
+                    </div>
+                    <button onclick="openWhatsApp('6289678977956')" class="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300 flex items-center justify-center space-x-2">
+                        <span>📱</span>
+                        <span>Chat Backup</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Channels Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-12 text-gray-800">Join Our Community</h3>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Saluran -->
+                <div class="bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg shadow-lg p-6 text-white card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">📢</span>
+                        </div>
+                        <h4 class="text-xl font-bold">Saluran Official</h4>
+                        <p class="opacity-90">Update & Info Terbaru</p>
+                    </div>
+                    <button onclick="openLink('https://www.whatsapp.com/channel/0029VbBAnJOAO7RB3trZBt46')" class="w-full bg-white bg-opacity-20 hover:bg-opacity-30 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                        Join Saluran
+                    </button>
+                </div>
+
+                <!-- Group -->
+                <div class="bg-gradient-to-r from-green-500 to-teal-500 rounded-lg shadow-lg p-6 text-white card-hover">
+                    <div class="text-center mb-4">
+                        <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">👥</span>
+                        </div>
+                        <h4 class="text-xl font-bold">JB The Spike Group</h4>
+                        <p class="opacity-90">Community & Discussion</p>
+                    </div>
+                    <button onclick="openLink('https://chat.whatsapp.com/LDJt5RhPPApB8NzRF7q5XZ')" class="w-full bg-white bg-opacity-20 hover:bg-opacity-30 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                        Join Group
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warning Section -->
+    <section class="py-12 bg-red-50 border-l-4 border-red-500">
+        <div class="container mx-auto px-6">
+            <div class="flex items-center space-x-4">
+                <div class="text-4xl">⚠️</div>
+                <div>
+                    <h4 class="text-xl font-bold text-red-800 mb-2">PERINGATAN PENTING!</h4>
+                    <p class="text-red-700 text-lg">Selain nomor di atas berarti CLONE! Admin selalu fast respon, kalau ga fast respon lagi mancing berarti 🎣</p>
+                    <p class="text-red-600 mt-2">Japost? PM ajah 😋 Free kok</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-lg p-8 max-w-md w-full mx-4">
+            <div class="text-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Order Service</h3>
+                <p id="selectedService" class="text-gray-600"></p>
+            </div>
+            <form id="orderForm" class="space-y-4">
+                <div>
+                    <label class="block text-gray-700 font-bold mb-2">Username Game:</label>
+                    <input type="text" id="username" class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:border-blue-500" placeholder="Masukkan username" required>
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-bold mb-2">Catatan Tambahan:</label>
+                    <textarea id="notes" class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:border-blue-500" rows="3" placeholder="Catatan khusus (opsional)"></textarea>
+                </div>
+                <div class="flex space-x-4">
+                    <button type="button" onclick="closeModal()" class="flex-1 bg-gray-500 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded-lg transition duration-300">
+                        Batal
+                    </button>
+                    <button type="submit" class="flex-1 bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg transition duration-300">
+                        Order via WhatsApp
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const services = [
+            { name: 'Liga', icon: '🏆', price: 'Mulai 10K', description: 'Joki naik liga/rank' },
+            { name: 'Rank', icon: '⭐', price: 'Mulai 15K', description: 'Boost ranking anda' },
+            { name: 'Story', icon: '📖', price: 'Mulai 20K', description: 'Complete story mode' },
+            { name: 'VPoint', icon: '💎', price: 'Mulai 5K', description: 'Farming VPoint' },
+            { name: 'Snow Raid', icon: '❄️', price: 'Mulai 25K', description: 'Snow Raid completion' },
+            { name: 'Colosseum', icon: '🏛️', price: 'Mulai 30K', description: 'Colosseum battles' },
+            { name: 'Tournament', icon: '🏅', price: 'Mulai 35K', description: 'Tournament participation' },
+            { name: 'Achievement', icon: '🎯', price: 'Mulai 12K', description: 'Unlock achievements' }
+        ];
+
+        function renderServices() {
+            const grid = document.getElementById('servicesGrid');
+            grid.innerHTML = services.map(service => `
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover cursor-pointer" onclick="openOrderModal('${service.name}')">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">${service.icon}</div>
+                        <h4 class="text-xl font-bold text-gray-800 mb-2">${service.name}</h4>
+                        <p class="text-gray-600 mb-4">${service.description}</p>
+                        <div class="bg-gradient-to-r from-blue-500 to-purple-500 text-white px-4 py-2 rounded-full font-bold">
+                            ${service.price}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openOrderModal(serviceName) {
+            document.getElementById('selectedService').textContent = serviceName;
+            document.getElementById('orderModal').classList.remove('hidden');
+            document.getElementById('orderModal').classList.add('flex');
+        }
+
+        function closeModal() {
+            document.getElementById('orderModal').classList.add('hidden');
+            document.getElementById('orderModal').classList.remove('flex');
+            document.getElementById('orderForm').reset();
+        }
+
+        function openWhatsApp(number) {
+            const url = `https://wa.me/${number}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        function openLink(url) {
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const serviceName = document.getElementById('selectedService').textContent;
+            const username = document.getElementById('username').value;
+            const notes = document.getElementById('notes').value;
+            
+            const message = `Halo admin! Saya ingin order joki:\n\n` +
+                          `🎮 Service: ${serviceName}\n` +
+                          `👤 Username: ${username}\n` +
+                          `📝 Catatan: ${notes || 'Tidak ada'}\n\n` +
+                          `Mohon info harga dan estimasi waktu. Terima kasih!`;
+            
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/62882006505675?text=${encodedMessage}`;
+            
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            closeModal();
+        });
+
+        // Close modal when clicking outside
+        document.getElementById('orderModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Initialize
+        renderServices();
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9860376353f0fd41',t:'MTc1OTAzMDc5NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
